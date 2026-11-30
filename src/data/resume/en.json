@@ -2,11 +2,11 @@
   "title": "Résumé",
   "htmlLang": "en",
   "reading": "",
-  "role": "Backend, data platforms & product development",
-  "summary": "Software engineer with about nine years of experience spanning financial data platforms and performance improvement, healthcare domain modelling and reusable systems, and building a startup product from scratch. My strength is turning complex business requirements into maintainable, extensible systems and carrying the work through design, development and operations.",
+  "role": "Java backend engineer (Spring Boot · Spark) / tech lead candidate",
+  "summary": "About nine years of backend development centred on Java and Spring Boot, across healthcare management systems and a financial regulatory data platform, covering requirements analysis, design, development and operations. For the last four years I worked on an HSBC project from its start as the technical lead within a six-person development team, owning design, task breakdown, code review, mentoring and production support. In both healthcare and finance I started with no domain knowledge, learned the business deeply, and focused on building maintainable systems a team can keep developing and running.",
   "facts": [
-    "~9 years in software development",
-    "Based in Tokyo · available from October 2026",
+    "~9 years of Java / Spring Boot",
+    "Based in Tokyo · job hunting, available now",
     "JLPT N2 · studying at a language school"
   ],
   "ui": {
@@ -31,43 +31,47 @@
       "company": "iSoftStone Information Technology (Group)",
       "project": "Client project: HSBC FRTB CVA",
       "period": "Sep 2021 – Jan 2026",
-      "summary": "Contributed to a financial-regulation data platform for global business teams, from requirements analysis and technical design to data-processing and calculation frameworks, production delivery and operational support. Worked in English with quants, business analysts, project managers and overseas users to turn regulatory and business requirements into maintainable systems.",
+      "summary": "Joined a new data platform for financial risk calculation and regulatory reporting from day one, covering the initial build, go-live, the large-scale data migration at release, and ongoing operations. Team of six developers and five business analysts, working in English with global users and vendors.",
       "points": [
-        "Built Java backend services for upstream data intake, ETL scheduling and data import into Opensee. Learned Spark and Scala from scratch and built a configurable ETL framework adopted by six business teams, supporting over 2,000 daily processing jobs.",
-        "Optimised Spark resource allocation and processing logic, reducing a workload of over 100 million records from about two hours to under 45 minutes.",
-        "Worked with business analysts, quants and users to clarify requirements and validate prototypes, delivering a Python framework for Basel SA-CVA capital calculations. Verified results against ISDA sample data and enabled global business teams to retrieve data and run calculations themselves.",
-        "Provided global production support and on-call coverage across time zones. Supported users in the US and other regions in English, coordinating with teams and vendors to resolve data delays, performance degradation and system incidents.",
-        "Independently identified the causes of four or more defects and performance issues and drove vendor fixes. Resolved a service slowdown affecting all users with the team.",
-        "Reduced manual work through Jenkins regression automation, enabling repeatable validation of calculation results after business changes. Contributed to production delivery through pre-release validation, operating procedures and data migration.",
-        "Handled task breakdown, developer guidance and code review. Documented and regularly shared implementation, operational and troubleshooting knowledge as a team reference for development and handover."
+        "Built the Java / Spring Boot backend for upstream data intake, job orchestration and Opensee integration.",
+        "Designed a rule-configured ETL framework in Scala / Spark that standardised processing, configuration and operations so developers new to Spark could use it; adopted by six business teams running 2,000+ jobs a day.",
+        "Analysed bottlenecks and cut processing of 100M+ records from about two hours to under 45 minutes.",
+        "Traced failures in Opensee, a closed-source product, to vendor defects using logs, data, official documentation and reproduction tests; drove official fixes with evidence and proposed and verified workarounds in the meantime.",
+        "Worked with business analysts on calculation requirements and built an SA-CVA calculation framework in Python.",
+        "Owned design, task breakdown, code review, SonarQube quality gates and mentoring; automated CI/CD, testing and releases with Jenkins Pipeline.",
+        "Supported global users and vendors in English, took about one week of on-call a month, and documented incident knowledge for the team."
       ],
-      "role": "Senior Software Engineer (Full-stack)",
+      "role": "Senior software engineer (technical lead)",
       "tech": [
         "Java",
-        "Python",
+        "Spring Boot",
         "Scala",
         "Spark",
+        "Python",
+        "PostgreSQL",
         "ClickHouse",
-        "Jenkins"
+        "Jenkins",
+        "GCP"
       ]
     },
     {
       "company": "Guangzhou Hexie Medical Technology",
       "project": "Chronic-disease management and healthcare systems",
       "period": "Jul 2017 – Sep 2021",
-      "summary": "As a core developer, handled requirements analysis, technical and architectural design, task breakdown, implementation and production maintenance. Turned medical and operational expertise into reusable software capabilities for chronic-disease management, health questionnaires and genetic-test reports.",
+      "summary": "Owned requirements analysis, design, task breakdown, implementation, deployment and maintenance for a chronic disease (diabetes, hypertension) management platform used by patients, doctors and agents, turning experts' judgement criteria into requirements and data structures.",
       "points": [
-        "Led domain modelling for the chronic-disease platform, separating shared management workflows from disease-specific rules. Extended diabetes management to hypertension and supported rollout to agents across China.",
-        "Redesigned questionnaire evaluation and genetic-report systems, separating shared processing from frequently changing business rules. Enabled doctors to configure questionnaires in Excel, reducing delivery time from about two weeks to three days; enabled genetic-test specialists to configure, test and publish report rules themselves.",
-        "Led the team to release an insurance sales-channel system in one week, integrating customer management, inventory and third-party shipping systems to support order processing, dispatch and reconciliation.",
-        "Introduced Spring Boot, DDD, Spock and code review to the team, with unit tests for management plans and core business rules."
+        "Externalised medical decision logic such as abnormal test results and complication risk into a rules engine (Easy Rules), so experts' criteria could be added or changed without code changes.",
+        "Designed the chronic disease domain model, separating shared care flows from disease-specific rules, and extended it from diabetes to hypertension.",
+        "Early in COVID-19, led a five-person team to design, build and launch an insurance-channel sales system in one week, integrated with inventory, CRM and an external shipping system and reconciled against shipping data.",
+        "Introduced Spring Boot, DDD and code review, gradually modularised the legacy system, and verified core business rules with JUnit / Spock."
       ],
-      "role": "Mid-level Java Engineer",
+      "role": "Java engineer (core developer)",
       "tech": [
         "Java",
         "Spring Boot",
+        "MyBatis",
         "Spring Data JPA",
-        "DDD",
+        "Easy Rules",
         "MySQL",
         "Redis",
         "Spock"
@@ -77,15 +81,17 @@
       "company": "Early-stage startup",
       "project": "Construction-machinery repair platform",
       "period": "Oct 2016 – May 2017",
-      "summary": "As the company's sole developer, built a construction-machinery repair platform from scratch around a WeChat official account, taking the initial product through development and release.",
+      "summary": "As the only developer at an early-stage startup, built a construction machinery repair platform from scratch on a WeChat official account.",
       "points": [
-        "Implemented the workflow from an owner's repair request through fault confirmation to technician dispatch.",
-        "Owned requirements, system design, Java backend development, deployment and day-to-day operations."
+        "Implemented the flow from repair requests and fault confirmation to dispatching technicians.",
+        "Handled requirements, design, Java / Spring Boot development, cloud deployment and operations alone to launch the service."
       ],
       "role": "Engineer (sole developer)",
       "tech": [
         "Java",
+        "Spring Boot",
         "MySQL",
+        "Alibaba Cloud",
         "Git"
       ]
     }
@@ -122,19 +128,19 @@
       "items": [
         {
           "k": "Backend",
-          "v": "Java, Spring Boot, Spring Data JPA, MyBatis, REST API, DDD"
+          "v": "Java (9 yrs), Spring Boot (9 yrs), Spring Data JPA, MyBatis, REST API, DDD, Easy Rules"
         },
         {
-          "k": "Data & DB",
-          "v": "MySQL, Redis, ClickHouse, Spark, ETL, Pandas"
+          "k": "Data & databases",
+          "v": "MySQL, PostgreSQL, ClickHouse, Redis, Scala / Apache Spark (4 yrs), ETL, Python / pandas"
         },
         {
-          "k": "Cloud & Ops",
-          "v": "GCP Compute Engine, Jenkins Pipeline, Linux, Tomcat, JUnit, Spock"
+          "k": "Testing, CI & ops",
+          "v": "JUnit, Spock, ScalaTest, pytest, Jenkins Pipeline, SonarQube, Linux, Tomcat"
         },
         {
-          "k": "Programming languages",
-          "v": "Java, Python, Scala, SQL"
+          "k": "Cloud & tools",
+          "v": "GCP, Alibaba Cloud, Git, Jira"
         }
       ]
     },
@@ -164,5 +170,5 @@
       "note": "B.Eng., Mineral Processing Engineering"
     }
   ],
-  "cta": "For a résumé or a work history tailored to a specific role, please reach out by email."
+  "cta": "I'm looking for Java backend roles in Japan. For a résumé or work history tailored to a specific role, please reach out by email."
 }

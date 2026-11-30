@@ -8,7 +8,7 @@ export const careerProfile = {
   alias: '樹（Itsuki）',
   email: 'caofeng@erzhiqian.cc',
   github: 'https://github.com/erzhiqianyi',
-  updated: '2026-09-06',
+  updated: '2026-11-30',
 };
 
 export type ResumeLocale = 'ja' | 'zh' | 'en';
